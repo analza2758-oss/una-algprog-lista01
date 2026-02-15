@@ -1,0 +1,22 @@
+Logística de E-commerce
+
+INÍCIO
+
+1- Abra o aplicativo da Amazon.
+2- Pesquise "Iphone 17" na barra de pesquisa.
+3- Selecione o produto desejado.
+4- Verifique o vendedor.
+5- SE o vendedor for Amazon ou loja Oficial Apple, continuar compra;
+6- SENÃO, procure em outro site oficial.
+7- Adicione ao carrinho.
+8- Verifique se o cartão possui saldo/limite suficiente para realizar a compra.
+9- SE o saldo for maior ou igual ao valor do produto, prossiga para o frete;
+10- SENÃO, cancele a compra.
+11- Verifique o tipo de frete.
+12- SE o frete for grátis, selecione esta opção;
+13- SENÃO, avaliar o prazo de entrega e escolher a melhor opção.
+14- Preencha os dados de entrega e pagamento.
+15- Confirme o pagamento.
+16- Finalize a compra.
+
+FIM

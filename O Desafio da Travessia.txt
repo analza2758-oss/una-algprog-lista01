@@ -1,0 +1,13 @@
+O Desafio da Travessia
+
+INÍCIO
+
+1- Levar a cabra para o outro lado do rio.
+2- Voltar sozinho.
+3- Levar o lobo para o outro lado.
+4- Trazer a cabra de volta.
+5- Levar a couve para o outro lado.
+6- Voltar sozinho.
+7- Levar a cabra para o outro lado.
+
+FIM

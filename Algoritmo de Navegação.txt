@@ -1,0 +1,23 @@
+Algoritmo de Navegação
+
+INÍCIO
+
+1- Verificar a distância entre minha localização atual e a estação de metrô Novo Eldorado.
+2- Verificar se está chovendo.
+3- SE estiver chovendo, solicitar um transporte por aplicativo;
+4- SENÃO, verificar a distância;
+5- SE a distância for menor ou igual a 1km, vá a pé;
+6- SENÃO, utilize algum meio de transporte.
+7- Caso for a pé:
+ 7.1- Sair de casa;
+ 7.2- Seguir pelo caminho mais curto até a estação;
+ 7.3- Chegar na estação.
+8- Caso utilize transporte por aplicativo:
+ 8.1- Abra o aplicativo;
+ 8.2- Solicite a viagem até a estação;
+ 8.3- Chegar na estação após o trajeto.
+9- Entrar na estação.
+10- Passar o cartão de passagem.
+11- Atravessar a catraca.
+
+FIM
